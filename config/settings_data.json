@@ -63,8 +63,8 @@
     "currency_code_enabled_product_pages": false,
     "currency_code_enabled_product_cards": false,
     "currency_code_enabled_cart_items": false,
-    "product_corner_radius": 0,
-    "card_corner_radius": 4,
+    "product_corner_radius": 12,
+    "card_corner_radius": 12,
     "show_variant_image": false,
     "variant_swatch_width": 34,
     "variant_swatch_height": 34,
@@ -77,12 +77,19 @@
     "palette_input_border": "{{ settings.color_palette.color3 }}",
     "palette_variant_border": "{{ settings.color_palette.color3 }}",
     "color_palette": {
-      "background": "#ffffff",
-      "foreground": "#000000",
-      "color1": "#333333",
-      "color2": "#EEF1EA",
-      "color3": "#DFDFDF"
-    }
+      "background": "#FFFFFF",
+      "foreground": "#162B2C",
+      "color1": "#007F79",
+      "color2": "#E0F5F2",
+      "color3": "#D5E4E2"
+    },
+    "auto_open_cart_drawer": true,
+    "palette_primary_button_background": "#007F79",
+    "palette_primary_button_text": "#FFFFFF",
+    "palette_primary_button_border": "#007F79",
+    "palette_selected_variant_background": "#E0F5F2",
+    "palette_selected_variant_text": "#123B3A",
+    "palette_selected_variant_border": "#007F79"
   },
   "presets": {
     "Default": {
