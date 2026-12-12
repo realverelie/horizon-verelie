@@ -284,7 +284,9 @@
         "products": [
           "the-muse-dot-set",
           "the-muse-stripe-set"
-        ]
+        ],
+        "flash_sale": true,
+        "sale_end": "2026-12-13T00:00:00-08:00"
       }
     },
     "verelie_story": {
