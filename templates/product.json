@@ -407,10 +407,15 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "verelie_details": {
+      "type": "verelie-product-details",
+      "settings": {}
     }
   },
   "order": [
     "main",
+    "verelie_details",
     "product_recommendations_qggXJq"
   ]
 }
