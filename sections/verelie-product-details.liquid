@@ -1,0 +1,47 @@
+{% liquid
+  assign current_product = product
+  assign benefits = current_product.metafields.custom.benefits
+  assign faq = current_product.metafields.custom.faq
+  assign has_video = false
+  for media in current_product.media
+    if media.media_type == 'video' or media.media_type == 'external_video'
+      assign has_video = true
+    endif
+  endfor
+%}
+{% if current_product != blank %}
+  <div class="verelie-more">
+    {% if benefits != blank %}
+      <section class="verelie-band"><p class="verelie-kicker">THE DETAILS</p><h2>Why you'll love it</h2><div class="verelie-copy">{{ benefits | metafield_tag }}</div></section>
+    {% endif %}
+    {% if has_video %}
+      <section class="verelie-extra"><p class="verelie-kicker">SEE IT IN ACTION</p><h2>A closer look.</h2><div class="verelie-videos">
+      {% for media in current_product.media %}
+        {% if media.media_type == 'video' %}
+          <div class="verelie-clip">{{ media | video_tag: controls: true, muted: true, playsinline: true, preload: 'metadata' }}</div>
+        {% elsif media.media_type == 'external_video' %}
+          <div class="verelie-clip">{{ media | external_video_tag: loading: 'lazy' }}</div>
+        {% endif %}
+      {% endfor %}
+      </div></section>
+    {% endif %}
+    {% assign detail_images = current_product.metafields.custom.detail_images.value %}
+    {% if detail_images != blank %}
+      <section class="verelie-extra"><p class="verelie-kicker">UP CLOSE</p><h2>It's all in the details.</h2><div class="verelie-detail-grid">{% for file in detail_images %}{% if file.preview_image %}{{ file.preview_image | image_url: width: 1000 | image_tag: loading: 'lazy' }}{% endif %}{% endfor %}</div></section>
+    {% endif %}
+    {% if faq != blank or shop.refund_policy.body != blank or shop.shipping_policy.body != blank %}
+      <section class="verelie-extra"><p class="verelie-kicker">NEED TO KNOW</p><h2>Frequently asked questions.</h2>
+        {% if faq != blank %}<div class="verelie-copy">{{ faq | metafield_tag }}</div>{% endif %}
+        {% if shop.shipping_policy.body != blank %}<details><summary>Shipping & delivery</summary><p><a href="{{ shop.shipping_policy.url }}">Read our shipping policy</a></p></details>{% endif %}
+        {% if shop.refund_policy.body != blank %}<details><summary>Returns & refunds</summary><p><a href="{{ shop.refund_policy.url }}">Read our return policy</a></p></details>{% endif %}
+      </section>
+    {% endif %}
+    {% if request.design_mode and has_video == false and benefits == blank and faq == blank and detail_images == blank %}<div class="verelie-extra"><p class="verelie-kicker">EDITOR ONLY</p><p>Add product videos and custom product fields to populate these reusable sections. This note is hidden from customers.</p></div>{% endif %}
+  </div>
+{% endif %}
+{% stylesheet %}
+.verelie-more{color:#162b2c}.verelie-extra,.verelie-band{padding:clamp(32px,5vw,70px) 24px;max-width:1160px;margin:auto}.verelie-band{background:#e0f5f2;border-radius:18px}.verelie-kicker{font-size:11px;letter-spacing:.16em;font-weight:700;color:#007f79;margin:0 0 8px}.verelie-more h2{font-size:clamp(28px,4vw,46px);font-weight:700;letter-spacing:-.04em;margin:0 0 20px}.verelie-copy{max-width:760px;line-height:1.7}.verelie-videos,.verelie-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.verelie-clip{aspect-ratio:9/16;background:#eef5f4;border-radius:14px;overflow:hidden;max-height:560px}.verelie-clip video,.verelie-clip iframe{display:block;width:100%;height:100%;object-fit:contain;border:0}.verelie-detail-grid img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:12px;background:#f3f6f5}.verelie-extra details{border-bottom:1px solid #d5e4e2;padding:18px 0}.verelie-extra summary{cursor:pointer;font-weight:600}.verelie-extra a{text-decoration:underline}.verelie-extra details p{margin:12px 0 0}@media(max-width:749px){.verelie-extra,.verelie-band{padding:32px 16px}.verelie-videos,.verelie-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.verelie-clip{border-radius:10px}}
+{% endstylesheet %}
+{% schema %}
+{"name":"Verelie product details","settings":[],"presets":[{"name":"Verelie product details"}],"enabled_on":{"templates":["product"]}}
+{% endschema %}
