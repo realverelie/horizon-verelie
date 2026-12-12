@@ -1875,3 +1875,9 @@ main > .shopify-section:first-child .section:not(.disable-section-top-offset) {
     margin-top: calc(var(--header-height) * var(--transparent-header-offset-boolean) * -1);
   }
 }
+
+/* Verelie monochrome cart drawer */
+#cart-drawer .theme-drawer__title{font-weight:800;letter-spacing:-.04em;color:#111}
+#cart-drawer .cart__checkout-button{background:#111;color:#fff;border:1px solid #111;border-radius:7px;min-height:52px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+#cart-drawer .cart-drawer__summary{background-color:#fff}
+#cart-drawer .cart-items__table-row{border-color:#e5e5e5}
