@@ -273,12 +273,18 @@
         "gap": 28,
         "padding-block-start": 48,
         "padding-block-end": 48
-      }
+      },
+      "disabled": true
     },
     "verelie_landing": {
       "type": "verelie-landing",
       "settings": {
-        "heading": "The Muse Collection"
+        "heading": "The Muse Collection",
+        "announcement": "THE STUDIO COLLECTION",
+        "products": [
+          "the-muse-dot-set",
+          "the-muse-stripe-set"
+        ]
       }
     }
   },
