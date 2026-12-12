@@ -86,7 +86,8 @@
         "reflection_opacity": 75,
         "padding-block-start": 100,
         "padding-block-end": 72
-      }
+      },
+      "disabled": true
     },
     "product_list_fa6P9H": {
       "type": "product-list",
@@ -273,9 +274,16 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "verelie_landing": {
+      "type": "verelie-landing",
+      "settings": {
+        "heading": "The Muse Collection"
+      }
     }
   },
   "order": [
+    "verelie_landing",
     "hero_jVaWmY",
     "product_list_fa6P9H"
   ]
