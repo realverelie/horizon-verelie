@@ -271,7 +271,8 @@
         "padding-block-start": 24,
         "padding-block-end": 36,
         "enable_sticky_add_to_cart": true
-      }
+      },
+      "disabled": true
     },
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
@@ -406,14 +407,27 @@
         "gap": 28,
         "padding-block-start": 48,
         "padding-block-end": 48
-      }
+      },
+      "disabled": true
     },
     "verelie_details": {
       "type": "verelie-product-details",
       "settings": {}
+    },
+    "verelie_landing": {
+      "type": "verelie-landing",
+      "settings": {
+        "heading": "The Muse Collection",
+        "announcement": "THE STUDIO COLLECTION",
+        "products": [
+          "the-muse-dot-set",
+          "the-muse-stripe-set"
+        ]
+      }
     }
   },
   "order": [
+    "verelie_landing",
     "main",
     "verelie_details",
     "product_recommendations_qggXJq"
