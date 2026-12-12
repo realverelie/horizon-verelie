@@ -78,18 +78,18 @@
     "palette_variant_border": "{{ settings.color_palette.color3 }}",
     "color_palette": {
       "background": "#FFFFFF",
-      "foreground": "#162B2C",
-      "color1": "#007F79",
-      "color2": "#E0F5F2",
-      "color3": "#D5E4E2"
+      "foreground": "#171717",
+      "color1": "#171717",
+      "color2": "#EEEEEE",
+      "color3": "#D9D9D9"
     },
     "auto_open_cart_drawer": true,
-    "palette_primary_button_background": "#007F79",
+    "palette_primary_button_background": "#171717",
     "palette_primary_button_text": "#FFFFFF",
-    "palette_primary_button_border": "#007F79",
-    "palette_selected_variant_background": "#E0F5F2",
-    "palette_selected_variant_text": "#123B3A",
-    "palette_selected_variant_border": "#007F79"
+    "palette_primary_button_border": "#171717",
+    "palette_selected_variant_background": "#EEEEEE",
+    "palette_selected_variant_text": "#171717",
+    "palette_selected_variant_border": "#171717"
   },
   "presets": {
     "Default": {

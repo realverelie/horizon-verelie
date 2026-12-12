@@ -424,10 +424,91 @@
           "the-muse-stripe-set"
         ]
       }
+    },
+    "verelie_story": {
+      "type": "verelie-story",
+      "settings": {
+        "products": [
+          "the-muse-dot-set",
+          "the-muse-stripe-set"
+        ],
+        "headline": "Your new everyday favorite.",
+        "copy": "<p>Two playful patterns. A coordinated look for the studio and beyond.</p>"
+      },
+      "blocks": {
+        "video_1": {
+          "type": "video",
+          "settings": {}
+        },
+        "video_2": {
+          "type": "video",
+          "settings": {}
+        },
+        "video_3": {
+          "type": "video",
+          "settings": {}
+        },
+        "video_4": {
+          "type": "video",
+          "settings": {}
+        },
+        "video_5": {
+          "type": "video",
+          "settings": {}
+        },
+        "detail_1": {
+          "type": "benefit",
+          "settings": {
+            "title": "Layered neckline",
+            "copy": "<p>A layered halter design.</p>"
+          }
+        },
+        "detail_2": {
+          "type": "benefit",
+          "settings": {
+            "title": "Playful pattern detailing",
+            "copy": "<p>Choose polka dots or stripes.</p>"
+          }
+        },
+        "detail_3": {
+          "type": "benefit",
+          "settings": {
+            "title": "Relaxed wide-leg silhouette",
+            "copy": "<p>Full-length pants with a relaxed shape.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What styles can I choose?",
+            "answer": "<p>Choose the Muse Dot Set or Muse Stripe Set using the style selector above.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How do I select my size?",
+            "answer": "<p>Select your preferred size from the available options.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "video_1",
+        "video_2",
+        "video_3",
+        "video_4",
+        "video_5",
+        "detail_1",
+        "detail_2",
+        "detail_3",
+        "faq_1",
+        "faq_2"
+      ]
     }
   },
   "order": [
     "verelie_landing",
+    "verelie_story",
     "main",
     "verelie_details",
     "product_recommendations_qggXJq"
